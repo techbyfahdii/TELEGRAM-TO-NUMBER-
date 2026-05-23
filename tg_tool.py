@@ -62,7 +62,7 @@ def info_tool():
         print("\n\033[1;31m[-] API Response Error or Server Maintenance.\033[0m")
 
     print("\n\033[1;36m" + "="*50 + "\033[0m")
-    print("\033[1;32mteach by Fardeen tools\033[0m")
+    print("\033[1;32mteach by FAHDII tool ™\033[0m")
 
 def main():
     banner()
